@@ -1,0 +1,31 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  place-items: center;
+}
+
+main {
+  width: min(520px, calc(100% - 48px));
+  padding: 48px;
+  text-align: center;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 16px 42px rgb(23 32 51 / 12%);
+}
+
+.eyebrow {
+  color: #0969da;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 12px 0;
+  font-size: clamp(2.25rem, 8vw, 4rem);
+}
